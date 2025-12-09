@@ -39,9 +39,9 @@ async function getCurrentUser(): Promise<User> {
   const users = [
     {
       id: 1,
-      name: 'Bhavdeep',
-      email: 'bhavdeep@kalvium.com',
-      github: 'https://github.com/Bhavdeep-Sai'
+      name: 'AbirpandA',
+      email: 'abirpanda335@gmail.com',
+      github: 'https://github.com/AbirpandA'
     }
   ];
   

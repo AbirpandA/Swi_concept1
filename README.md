@@ -47,7 +47,11 @@ const res = await fetch('https://api.example.com/posts', {
 
 ### 2. ⚡ Dynamic Rendering (SSR) - `/dynamic-page`
 
-**Configuration:**
+**Configuration:**git fetch origin
+git pull --rebase origin main
+git push -u origin maingit fetch origin
+git pull --rebase origin main
+git push -u origin main
 ```typescript
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
